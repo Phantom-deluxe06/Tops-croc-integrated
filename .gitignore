@@ -62,7 +62,7 @@ __pycache__/
 /synopsys/reports
 /synopsys/save
 /synopsys/out
-/synopsys/
+# synopsys: track scripts, ignore tool output
 /synopsys/default.svf
 /synopsys/.synopsys_dc.setup
 /synopsys/.synopsys_pt.setup
@@ -91,3 +91,19 @@ __pycache__/
 /yosys/out
 # internal CI checkout of croc-nonfree
 /nonfree
+synopsys/**/*.log
+synopsys/**/reports/
+synopsys/**/out/
+synopsys/dc/WORK/
+synopsys/dc/croc_analyze.tcl
+synopsys/vcs/simv*
+synopsys/vcs/csrc/
+synopsys/vcs/*.f
+synopsys/vcs/*.fsdb
+synopsys/vcs/*.txt
+synopsys/vcs/ucli.key
+synopsys/vcs/dump.ucli
+synopsys/vcs/verdi*
+synopsys/vcs/novas*
+synopsys/icc2/croc_lib/
+synopsys/icc2/logs/
