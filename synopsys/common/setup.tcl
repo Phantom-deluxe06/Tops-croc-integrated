@@ -29,17 +29,17 @@ set LINK_DB [list \
 ]
 
 # ---- Technology / physical files (verify with check_paths below) ----------
-set TECH_TF   $SAED/tech/milkyway/saed32nm_1p9m_mw.tf
-set TLUP_MAX  $SAED/tech/star_rcxt/saed32nm_1p9m_Cmax.tluplus
-set TLUP_MIN  $SAED/tech/star_rcxt/saed32nm_1p9m_Cmin.tluplus
-set TLUP_MAP  $SAED/tech/star_rcxt/saed32nm_tf_itf_tluplus.map
+set TECH_TF   $SAED/tech/tf/saed32nm_1p9m.tf
+set TLUP_MAX  $SAED/tech/starrc/max/saed32nm_1p9m_Cmax.tluplus
+set TLUP_MIN  $SAED/tech/starrc/min/saed32nm_1p9m_Cmin.tluplus
+set TLUP_MAP  $SAED/tech/starrc/saed32nm_tf_itf_tluplus.map
 set STD_LEF   $SAED/lib/stdcell_rvt/lef/saed32nm_rvt_1p9m.lef
-set STD_GDS   $SAED/lib/stdcell_rvt/gds/saed32nm_rvt.gds
-set GDS_MAP   $SAED/tech/milkyway/saed32nm_1p9m_gdsout_mw.map
+set STD_GDS   $SAED/lib/stdcell_rvt/gds/saed32nm_rvt_oa.gds
+set GDS_MAP   $SAED/tech/map/saed32nm_1p9m_gdsout.map
 set STD_VLOG  $SAED/lib/stdcell_rvt/verilog/saed32nm.v
 
 # Output NDM reference library built by icc2/00_build_ndm.tcl
-set STD_NDM   [file join $SYN_ROOT icc2 ndm saed32rvt.ndm]
+set STD_NDM   $SAED/lib/stdcell_rvt/ndm/saed32rvt_base_frame_timing.ndm
 
 # ---- Sanity check: print any file that does not exist ---------------------
 proc check_paths {} {
