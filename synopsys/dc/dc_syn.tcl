@@ -48,3 +48,4 @@ write_sdc  out/${DESIGN}.sdc
 write_sdf  out/${DESIGN}_dc.sdf
 
 puts "==== DC done: see reports/10_qor.rpt ===="
+exit

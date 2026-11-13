@@ -67,6 +67,8 @@ module user_domain import user_pkg::*; import croc_pkg::*; #(
   //-----------------------------------------------------------------------------------------------
 
   logic [cf_math_pkg::idx_width(NumDemuxSbr)-1:0] user_idx;
+  logic [cf_math_pkg::idx_width(NumDemuxSbr)-1:0] user_err_idx;
+  assign user_err_idx = UserError;  // sized for addr_decode port (fixes DC LINK-3)
 
   addr_decode #(
     .NoIndices ( NumDemuxSbr                    ),
@@ -81,7 +83,7 @@ module user_domain import user_pkg::*; import croc_pkg::*; #(
     .dec_valid_o      (),
     .dec_error_o      (),
     .en_default_idx_i ( 1'b1      ),
-    .default_idx_i    ( UserError )
+    .default_idx_i    ( user_err_idx )
   );
 
   obi_demux #(
