@@ -107,3 +107,4 @@ synopsys/vcs/verdi*
 synopsys/vcs/novas*
 synopsys/icc2/croc_lib/
 synopsys/icc2/logs/
+synopsys/vcs/*.vcd

@@ -28,8 +28,8 @@ current_scenario func@tt
 read_sdc ../dc/out/${DESIGN}.sdc
 set_parasitic_parameters -corners tt -late_spec Cmax -early_spec Cmin
 set_temperature 25 -corners tt
-set_voltage 0.78 -corners tt -object_list [get_nets VDD]
-set_voltage 0.00 -corners tt -object_list [get_nets VSS]
+# (no UPF) voltage comes from the tt0p78v25c library: 0.78 V
+# (no UPF) voltage comes from the tt0p78v25c library: 0.78 V
 set_scenario_status func@tt -active true -setup true -hold true \
     -leakage_power true -dynamic_power true -max_transition true -max_capacitance true
 
