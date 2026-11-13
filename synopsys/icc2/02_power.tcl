@@ -24,6 +24,9 @@ create_pg_std_cell_conn_pattern rail_pat -layers {M1}
 set_pg_strategy rail_s -core -pattern {{name: rail_pat} {nets: {VDD VSS}}}
 
 compile_pg -strategies {ring_s mesh_s rail_s}
+# rails (M1) and mesh (M8) are different strategies -> no vias between them yet.
+# Drop stacked vias M1..M8 wherever a rail crosses a strap of the same net.
+create_pg_vias -nets {VDD VSS} -from_layers M1 -to_layers M8 -drc no_check
 
 check_pg_connectivity > reports/02_pg_connectivity.rpt
 check_pg_drc          > reports/02_pg_drc.rpt
