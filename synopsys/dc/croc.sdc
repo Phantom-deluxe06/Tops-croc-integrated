@@ -13,7 +13,8 @@ create_clock -name clk_rtc -period $RTC_PERIOD  [get_ports ref_clk_i]
 # The three clocks are unrelated; the RTL already has CDC synchronisers.
 set_clock_groups -asynchronous -group clk_sys -group clk_jtg -group clk_rtc
 
-set_clock_uncertainty 0.20 [all_clocks]
+set_clock_uncertainty -setup 0.20 [all_clocks]
+set_clock_uncertainty -hold  0.05 [all_clocks]
 set_clock_transition  0.10 [all_clocks]
 
 # --- Test mode tied off (functional mode only) -----------------------------
