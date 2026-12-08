@@ -1,0 +1,33 @@
+{
+  "DIMS": [
+    60,
+    32,
+    16,
+    5
+  ],
+  "SHIFT": [
+    7,
+    7
+  ],
+  "FW": [
+    5,
+    5,
+    4
+  ],
+  "FY": [
+    5,
+    3
+  ],
+  "F_X": 7,
+  "F_LOGIT": 7,
+  "K_FRAMES": 4,
+  "UNKNOWN_THR_DEFAULT": 256,
+  "UNKNOWN_THR_FLOAT": 2.0,
+  "WEIGHT_BYTE_OFFSET": [
+    0,
+    1920,
+    2432
+  ],
+  "BIAS_WORD_OFFSET": 628,
+  "TOTAL_WORDS": 681
+}
