@@ -21,10 +21,21 @@ module user_domain import user_pkg::*; import croc_pkg::*; #(
   input  mgr_obi_rsp_t user_mgr_obi_rsp_i,
 
   input  logic [      GpioCount-1:0] gpio_in_sync_i, // synchronized GPIO inputs
-  output logic [NumExternalIrqs-1:0] interrupts_o    // interrupts to core
+  output logic [NumExternalIrqs-1:0] interrupts_o,   // interrupts to core
+
+  // ---- TOPS accelerator ADC pins ----
+  input  logic [15:0] tops_adc_par_data_i,
+  input  logic        tops_adc_par_strobe_i,
+  input  logic        tops_adc_par_iq_i,
+  output logic        tops_adc_convst_o,
+  output logic        tops_adc_spi_sclk_o,
+  output logic        tops_adc_spi_cs_n_o,
+  input  logic        tops_adc_spi_miso_i
 );
 
-  assign interrupts_o = '0;
+  // TOPS decision interrupt -> external interrupt 0, others unused
+  logic tops_irq;
+  assign interrupts_o = {{(NumExternalIrqs-1){1'b0}}, tops_irq};
 
 
   //////////////////////
@@ -67,8 +78,10 @@ module user_domain import user_pkg::*; import croc_pkg::*; #(
   //-----------------------------------------------------------------------------------------------
 
   logic [cf_math_pkg::idx_width(NumDemuxSbr)-1:0] user_idx;
+  // DC fix from the Croc flow (commit 98147f6): UserError is a 5-bit enum but default_idx_i is
+  // idx_width(NumDemuxSbr) bits wide; without this cast DC fails to link addr_decode (LINK-3/LINK-25).
   logic [cf_math_pkg::idx_width(NumDemuxSbr)-1:0] user_err_idx;
-  assign user_err_idx = UserError;  // sized for addr_decode port (fixes DC LINK-3)
+  assign user_err_idx = UserError;
 
   addr_decode #(
     .NoIndices ( NumDemuxSbr                    ),
@@ -109,21 +122,27 @@ module user_domain import user_pkg::*; import croc_pkg::*; #(
 // User Subordinates
 //-------------------------------------------------------------------------------------------------
 
-  ///////////////////////////////////
-  // Replace this with your Design //
-  ///////////////////////////////////
-  obi_err_sbr #(
-    .ObiCfg      ( SbrObiCfg     ),
-    .obi_req_t   ( sbr_obi_req_t ),
-    .obi_rsp_t   ( sbr_obi_rsp_t ),
-    .NumMaxTrans ( 1             ),
-    .RspData     ( 32'hBADCAB1E  )
-  ) i_your_design_goes_here (
+  ///////////////////////////////////////////////////////////
+  // TOPS RF signal-classification accelerator (0x2000_0000) //
+  ///////////////////////////////////////////////////////////
+  tops_top #(
+    .obi_req_t       ( sbr_obi_req_t     ),
+    .obi_rsp_t       ( sbr_obi_rsp_t     ),
+    .IdWidth         ( SbrObiCfg.IdWidth ),
+    .WBANK_USE_MACRO ( 1'b1              )
+  ) i_tops (
     .clk_i,
     .rst_ni,
-    .testmode_i ( testmode_i          ),
-    .obi_req_i  ( user_design_obi_req ),
-    .obi_rsp_o  ( user_design_obi_rsp )
+    .obi_req_i        ( user_design_obi_req ),
+    .obi_rsp_o        ( user_design_obi_rsp ),
+    .adc_par_data_i   ( tops_adc_par_data_i   ),
+    .adc_par_strobe_i ( tops_adc_par_strobe_i ),
+    .adc_par_iq_i     ( tops_adc_par_iq_i     ),
+    .adc_convst_o     ( tops_adc_convst_o     ),
+    .adc_spi_sclk_o   ( tops_adc_spi_sclk_o   ),
+    .adc_spi_cs_n_o   ( tops_adc_spi_cs_n_o   ),
+    .adc_spi_miso_i   ( tops_adc_spi_miso_i   ),
+    .irq_o            ( tops_irq              )
   );
 
   // Error Subordinate

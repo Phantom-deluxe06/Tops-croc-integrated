@@ -25,7 +25,16 @@ module croc_soc import croc_pkg::*; #(
 
   input  logic [GpioCount-1:0] gpio_i,       // Input from GPIO pins
   output logic [GpioCount-1:0] gpio_o,       // Output to GPIO pins
-  output logic [GpioCount-1:0] gpio_out_en_o // Output enable signal; 0 -> input, 1 -> output
+  output logic [GpioCount-1:0] gpio_out_en_o, // Output enable signal; 0 -> input, 1 -> output
+
+  // TOPS accelerator ADC pins (parallel or SPI interface)
+  input  logic [15:0] tops_adc_par_data_i,
+  input  logic        tops_adc_par_strobe_i,
+  input  logic        tops_adc_par_iq_i,
+  output logic        tops_adc_convst_o,
+  output logic        tops_adc_spi_sclk_o,
+  output logic        tops_adc_spi_cs_n_o,
+  input  logic        tops_adc_spi_miso_i
 );
 
   logic synced_rst_n;
@@ -100,7 +109,15 @@ user_domain #(
   .user_mgr_obi_rsp_i ( user_mgr_obi_rsp ),
 
   .gpio_in_sync_i ( gpio_in_sync ),
-  .interrupts_o   ( interrupts   )
+  .interrupts_o   ( interrupts   ),
+
+  .tops_adc_par_data_i,
+  .tops_adc_par_strobe_i,
+  .tops_adc_par_iq_i,
+  .tops_adc_convst_o,
+  .tops_adc_spi_sclk_o,
+  .tops_adc_spi_cs_n_o,
+  .tops_adc_spi_miso_i
 );
 
 endmodule

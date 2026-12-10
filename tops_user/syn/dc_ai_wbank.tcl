@@ -27,7 +27,6 @@ set_app_var link_library   [list * $std_db $sram_db]
 define_design_lib WORK -path ./syn/work
 analyze -format sverilog {rtl/ai_sram_1rw.sv rtl/ai_wbank.sv}
 elaborate ai_wbank -parameters "USE_MACRO=$USE_MACRO"
-current_design ai_wbank
 link
 
 # --- 3. Constraints: 100 MHz, simple I/O budgets -------------------------------

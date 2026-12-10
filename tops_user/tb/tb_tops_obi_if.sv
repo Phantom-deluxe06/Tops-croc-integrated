@@ -12,7 +12,7 @@ module tb_if;
   // dummy block: 16 registers, gnt=req, rvalid one cycle later
   logic [31:0] mem [16];
   assign r_gnt = r_req;
-  always_ff @(posedge clk) begin
+  always @(posedge clk) begin
     r_rv <= r_req && r_gnt;
     if (r_req && r_gnt) begin
       if (r_we) mem[r_addr[5:2]] <= r_wd;
@@ -40,6 +40,7 @@ module tb_if;
     // gnt must not depend on req: check gnt while idle with req=0
     if(!rs.gnt) begin errors++; $display("gnt low while idle"); end
     $display("DONE reads=%0d errors=%0d", n, errors);
+    if (errors == 0) $display("TEST PASSED  (tops_obi_if: 16 writes + 16 reads, ids, gnt)"); else $display("TEST FAILED  errors=%0d", errors);
     $finish;
   end
 endmodule

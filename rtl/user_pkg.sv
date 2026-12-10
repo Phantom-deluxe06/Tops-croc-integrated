@@ -34,7 +34,7 @@ package user_pkg;
     '{
       idx:        UserDesign,
       start_addr: croc_pkg::UserBaseAddr,
-      end_addr:   croc_pkg::UserBaseAddr + 32'h1000_0000
+      end_addr:   croc_pkg::UserBaseAddr + 32'h0000_4000   // TOPS: ADC 0x0000, DSP 0x1000, AI 0x2000, weight bank 0x3000
     }
   };
   // All addresses outside the defined address rules go to the error subordinate

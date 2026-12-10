@@ -1,0 +1,148 @@
+GNU gdb (GDB) Rocky Linux 8.2-20.1.el8_10
+Copyright (C) 2018 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+Type "show copying" and "show warranty" for details.
+This GDB was configured as "x86_64-redhat-linux-gnu".
+Type "show configuration" for configuration details.
+For bug reporting instructions, please see:
+<http://www.gnu.org/software/gdb/bugs/>.
+Find the GDB manual and other documentation resources online at:
+    <http://www.gnu.org/software/gdb/documentation/>.
+
+For help, type "help".
+Type "apropos word" to search for commands related to "word".
+Attaching to process 143400
+[New LWP 143401]
+[New LWP 143415]
+[New LWP 143485]
+[New LWP 143522]
+[New LWP 143523]
+[New LWP 143524]
+[New LWP 143525]
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/usr/lib64/libthread_db.so.1".
+0x00007f88f4cc8532 in waitpid () from /lib64/libc.so.6
+Missing separate debuginfos, use: yum debuginfo-install bzip2-libs-1.0.6-28.el8_10.x86_64 cyrus-sasl-lib-2.1.27-6.el8_5.x86_64 dbus-glib-0.110-2.el8.x86_64 dbus-libs-1.12.8-28.el8_10.x86_64 expat-2.5.0-4.el8_10.x86_64 flac-libs-1.3.2-11.el8.x86_64 glib2-2.56.4-178.el8_10.x86_64 glibc-2.28-251.el8_10.43.x86_64 gmp-6.1.2-12.el8.x86_64 gnutls-3.6.16-8.el8_10.6.x86_64 graphite2-1.3.10-10.el8.x86_64 gsm-1.0.17-5.el8.x86_64 keyutils-libs-1.5.10-9.el8.x86_64 libICE-1.0.9-15.el8.x86_64 libSM-1.2.3-1.el8.x86_64 libX11-1.6.8-9.el8_10.x86_64 libX11-xcb-1.6.8-9.el8_10.x86_64 libXScrnSaver-1.2.3-1.el8.x86_64 libXau-1.0.9-3.el8.x86_64 libXcomposite-0.4.4-14.el8.x86_64 libXext-1.3.4-1.el8.x86_64 libXft-2.3.3-1.el8.x86_64 libXrender-0.9.10-7.el8.x86_64 libXtst-1.2.3-7.el8.x86_64 libasyncns-0.8-14.el8.x86_64 libblkid-2.32.1-48.el8_10.x86_64 libcom_err-1.45.6-7.el8_10.x86_64 libgcrypt-1.8.5-8.el8_10.x86_64 libgpg-error-1.31-1.el8.x86_64 libmount-2.32.1-48.el8_10.x86_64 libogg-1.3.2-10.el8.x86_64 libselinux-2.9-11.el8_10.x86_64 libsndfile-1.0.28-17.el8_10.x86_64 libtasn1-4.13-6.el8_10.x86_64 libuuid-2.32.1-48.el8_10.x86_64 libvorbis-1.3.6-2.el8.x86_64 libxcb-1.13.1-1.el8.x86_64 libxcrypt-4.1.1-6.el8.x86_64 lm_sensors-libs-3.4.0-23.20180522git70f7e08.el8.x86_64 lz4-libs-1.8.3-5.el8_10.x86_64 nettle-3.4.1-7.el8.x86_64 openssl-libs-1.1.1k-17.el8_10.x86_64 pcre-8.42-6.el8.x86_64 pulseaudio-libs-14.0-4.el8.x86_64 pulseaudio-libs-glib2-14.0-4.el8.x86_64 sqlite-libs-3.26.0-21.el8_10.x86_64
+(gdb) (gdb) 
+Thread 8 (Thread 0x7f87eb7ff700 (LWP 143525)):
+#0  0x00007f88f4cf770d in syscall () at /lib64/libc.so.6
+#1  0x00007f8960d39ddc in tbb::detail::r1::futex_wait (comparand=2, futex=0x7f88f863e22c) at /remote/dept5188e/pfurnanz/p4/dgcom_s_dev/third_party_sw/tbb/oneTBB-2021.5.0/src/tbb/semaphore.h:290
+#2  0x00007f8960d39ddc in tbb::detail::r1::binary_semaphore::P() (this=0x7f88f863e22c) at /remote/dept5188e/pfurnanz/p4/dgcom_s_dev/third_party_sw/tbb/oneTBB-2021.5.0/src/tbb/semaphore.h:290
+#3  0x00007f8960d33a18 in tbb::detail::r1::rml::internal::thread_monitor::commit_wait(tbb::detail::r1::rml::internal::thread_monitor::cookie&) (c=..., this=0x7f88f863e220) at /remote/dept5188e/pfurnanz/p4/dgcom_s_dev/third_party_sw/tbb/oneTBB-2021.5.0/src/tbb/rml_thread_monitor.h:243
+#4  0x00007f8960d33a18 in tbb::detail::r1::rml::private_worker::run() (this=0x7f88f863e200) at /remote/dept5188e/pfurnanz/p4/dgcom_s_dev/third_party_sw/tbb/oneTBB-2021.5.0/src/tbb/private_server.cpp:274
+#5  0x00007f8960d33a18 in tbb::detail::r1::rml::private_worker::thread_routine(void*) (arg=0x7f88f863e200) at /remote/dept5188e/pfurnanz/p4/dgcom_s_dev/third_party_sw/tbb/oneTBB-2021.5.0/src/tbb/private_server.cpp:221
+#6  0x000000002de22423 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#7  0x00007f89604081ca in start_thread () at /lib64/libpthread.so.0
+#8  0x00007f88f4cfe8a3 in clone () at /lib64/libc.so.6
+
+Thread 7 (Thread 0x7f87e2dff700 (LWP 143524)):
+#0  0x00007f88f4cf770d in syscall () at /lib64/libc.so.6
+#1  0x00007f8960d39ddc in tbb::detail::r1::futex_wait (comparand=2, futex=0x7f88f863e1ac) at /remote/dept5188e/pfurnanz/p4/dgcom_s_dev/third_party_sw/tbb/oneTBB-2021.5.0/src/tbb/semaphore.h:290
+#2  0x00007f8960d39ddc in tbb::detail::r1::binary_semaphore::P() (this=0x7f88f863e1ac) at /remote/dept5188e/pfurnanz/p4/dgcom_s_dev/third_party_sw/tbb/oneTBB-2021.5.0/src/tbb/semaphore.h:290
+#3  0x00007f8960d33a18 in tbb::detail::r1::rml::internal::thread_monitor::commit_wait(tbb::detail::r1::rml::internal::thread_monitor::cookie&) (c=..., this=0x7f88f863e1a0) at /remote/dept5188e/pfurnanz/p4/dgcom_s_dev/third_party_sw/tbb/oneTBB-2021.5.0/src/tbb/rml_thread_monitor.h:243
+#4  0x00007f8960d33a18 in tbb::detail::r1::rml::private_worker::run() (this=0x7f88f863e180) at /remote/dept5188e/pfurnanz/p4/dgcom_s_dev/third_party_sw/tbb/oneTBB-2021.5.0/src/tbb/private_server.cpp:274
+#5  0x00007f8960d33a18 in tbb::detail::r1::rml::private_worker::thread_routine(void*) (arg=0x7f88f863e180) at /remote/dept5188e/pfurnanz/p4/dgcom_s_dev/third_party_sw/tbb/oneTBB-2021.5.0/src/tbb/private_server.cpp:221
+#6  0x000000002de22423 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#7  0x00007f89604081ca in start_thread () at /lib64/libpthread.so.0
+#8  0x00007f88f4cfe8a3 in clone () at /lib64/libc.so.6
+
+Thread 6 (Thread 0x7f87da3ff700 (LWP 143523)):
+#0  0x00007f88f4cf770d in syscall () at /lib64/libc.so.6
+#1  0x00007f8960d39ddc in tbb::detail::r1::futex_wait (comparand=2, futex=0x7f88f863e32c) at /remote/dept5188e/pfurnanz/p4/dgcom_s_dev/third_party_sw/tbb/oneTBB-2021.5.0/src/tbb/semaphore.h:290
+#2  0x00007f8960d39ddc in tbb::detail::r1::binary_semaphore::P() (this=0x7f88f863e32c) at /remote/dept5188e/pfurnanz/p4/dgcom_s_dev/third_party_sw/tbb/oneTBB-2021.5.0/src/tbb/semaphore.h:290
+#3  0x00007f8960d33a18 in tbb::detail::r1::rml::internal::thread_monitor::commit_wait(tbb::detail::r1::rml::internal::thread_monitor::cookie&) (c=..., this=0x7f88f863e320) at /remote/dept5188e/pfurnanz/p4/dgcom_s_dev/third_party_sw/tbb/oneTBB-2021.5.0/src/tbb/rml_thread_monitor.h:243
+#4  0x00007f8960d33a18 in tbb::detail::r1::rml::private_worker::run() (this=0x7f88f863e300) at /remote/dept5188e/pfurnanz/p4/dgcom_s_dev/third_party_sw/tbb/oneTBB-2021.5.0/src/tbb/private_server.cpp:274
+#5  0x00007f8960d33a18 in tbb::detail::r1::rml::private_worker::thread_routine(void*) (arg=0x7f88f863e300) at /remote/dept5188e/pfurnanz/p4/dgcom_s_dev/third_party_sw/tbb/oneTBB-2021.5.0/src/tbb/private_server.cpp:221
+#6  0x000000002de22423 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#7  0x00007f89604081ca in start_thread () at /lib64/libpthread.so.0
+#8  0x00007f88f4cfe8a3 in clone () at /lib64/libc.so.6
+
+Thread 5 (Thread 0x7f87d19ff700 (LWP 143522)):
+#0  0x00007f88f4cf770d in syscall () at /lib64/libc.so.6
+#1  0x00007f8960d39ddc in tbb::detail::r1::futex_wait (comparand=2, futex=0x7f88f863e2ac) at /remote/dept5188e/pfurnanz/p4/dgcom_s_dev/third_party_sw/tbb/oneTBB-2021.5.0/src/tbb/semaphore.h:290
+#2  0x00007f8960d39ddc in tbb::detail::r1::binary_semaphore::P() (this=0x7f88f863e2ac) at /remote/dept5188e/pfurnanz/p4/dgcom_s_dev/third_party_sw/tbb/oneTBB-2021.5.0/src/tbb/semaphore.h:290
+#3  0x00007f8960d33a18 in tbb::detail::r1::rml::internal::thread_monitor::commit_wait(tbb::detail::r1::rml::internal::thread_monitor::cookie&) (c=..., this=0x7f88f863e2a0) at /remote/dept5188e/pfurnanz/p4/dgcom_s_dev/third_party_sw/tbb/oneTBB-2021.5.0/src/tbb/rml_thread_monitor.h:243
+#4  0x00007f8960d33a18 in tbb::detail::r1::rml::private_worker::run() (this=0x7f88f863e280) at /remote/dept5188e/pfurnanz/p4/dgcom_s_dev/third_party_sw/tbb/oneTBB-2021.5.0/src/tbb/private_server.cpp:274
+#5  0x00007f8960d33a18 in tbb::detail::r1::rml::private_worker::thread_routine(void*) (arg=0x7f88f863e280) at /remote/dept5188e/pfurnanz/p4/dgcom_s_dev/third_party_sw/tbb/oneTBB-2021.5.0/src/tbb/private_server.cpp:221
+#6  0x000000002de22423 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#7  0x00007f89604081ca in start_thread () at /lib64/libpthread.so.0
+#8  0x00007f88f4cfe8a3 in clone () at /lib64/libc.so.6
+
+Thread 4 (Thread 0x7f88cf3ff700 (LWP 143485)):
+#0  0x00007f88f4cc87e8 in nanosleep () at /lib64/libc.so.6
+#1  0x00007f88f4cc86ee in sleep () at /lib64/libc.so.6
+#2  0x000000002da9bf6d in SNPSee_736c226cc0f9d19c9f03a5b629cc1ac67c55aabab371cb493cbe3cfa24e022212a2bcadfa6af024e0b25b9779f0423a5d122967b11fd1c59 ()
+#3  0x00007f89598cebb0 in std::execute_native_thread_routine(void*) (__p=0xa8424570) at ../../../../../src/gcc-9.2.0/libstdc++-v3/src/c++11/thread.cc:80
+#4  0x000000002de22423 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#5  0x00007f89604081ca in start_thread () at /lib64/libpthread.so.0
+#6  0x00007f88f4cfe8a3 in clone () at /lib64/libc.so.6
+
+Thread 3 (Thread 0x7f88d17ff700 (LWP 143415)):
+#0  0x00007f88f4cf43ef in select () at /lib64/libc.so.6
+#1  0x000000002de5cab6 in SNPSee_554ec7c90557bab679d871cd58526530 ()
+#2  0x000000002de22423 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#3  0x00007f89604081ca in start_thread () at /lib64/libpthread.so.0
+#4  0x00007f88f4cfe8a3 in clone () at /lib64/libc.so.6
+
+Thread 2 (Thread 0x7f88dfbff700 (LWP 143401)):
+#0  0x00007f896040e371 in pthread_cond_wait@@GLIBC_2.3.2 () at /lib64/libpthread.so.0
+#1  0x00007f88fcb7aea5 in background_thread_sleep (tsdn=<optimized out>, interval=<optimized out>, info=<optimized out>) at src/background_thread.c:232
+#2  0x00007f88fcb7aea5 in background_work_sleep_once (ind=0, info=<optimized out>, tsdn=<optimized out>) at src/background_thread.c:307
+#3  0x00007f88fcb7aea5 in background_thread0_work (tsd=<optimized out>) at src/background_thread.c:452
+#4  0x00007f88fcb7aea5 in background_work (ind=<optimized out>, tsd=<optimized out>) at src/background_thread.c:490
+#5  0x00007f88fcb7aea5 in background_thread_entry (ind_arg=<optimized out>) at src/background_thread.c:522
+#6  0x000000002de22423 in SNPSee_d9c72da67e7a1f57e9891545cd875e2719332304182309de ()
+#7  0x00007f89604081ca in start_thread () at /lib64/libpthread.so.0
+#8  0x00007f88f4cfe8a3 in clone () at /lib64/libc.so.6
+
+Thread 1 (Thread 0x7f88f9279900 (LWP 143400)):
+#0  0x00007f88f4cc8532 in waitpid () at /lib64/libc.so.6
+#1  0x00007f88f4c475e7 in do_system () at /lib64/libc.so.6
+#2  0x000000002de2458f in SNPSee_216f3c2f4c55dbceb170dcb7639b9c2cdd496024a8e266b98132685c735317487fd2aa296d8a7317 ()
+#3  0x000000002de25f8f in SNPSee_216f3c2f4c55dbceb170dcb7639b9c2cdd496024a8e266b98132685c735317484a021951c8b3b34314fe2ade355c4696 ()
+#4  0x000000002d9d6e95 in SNPSee_9ea8dbbd5e74784445edf9ed12a0bc4777b489dcaefdb88f6c0991497dfc16a1f1ee4f39216b1e41 ()
+#5  0x000000002d9da2c5 in SNPSee_9ea8dbbd5e74784484d3cce2fced02c05a3783bc3b9f8fad49ba3bacacc1ac73ecf347a38534d06f ()
+#6  0x00007f8960412990 in <signal handler called> () at /lib64/libpthread.so.0
+#7  0x00000000308d7cb6 in SNPSee_fab5295049e0c62e29108685afd909a44f3d2e9bbe2660acd79278bdc1fe336c59b93634335cb1e7f3a7204359a2f0f98cd3a4393b096967c793d1874edc8bc8fa82cf993155441cc01a32d9622388c908ce44d3bc93b14d37d4279f3f446efb7315a78af8e35ac8801abeb88b115d5f1a7335e22870baf3 ()
+#8  0x00000000308d812b in SNPSee_7ea707cbfa4c2d5d4e381601dd77e15dace775eb8a368f7dcf31a09535bc92e254bac7099459eebf7c0abbc33c68f05318197b074ddf707a2eca50c7d298881b1879e3708dea3030971ffe28c3e8a646e2f59d44e8b107557d1bc84113fad0676f11ac4af5ffec8f ()
+#9  0x00000000309313ba in SNPSee_7ea707cbfa4c2d5d4e381601dd77e15d449c8580cb9587d1f6f98f40d99e0b4d0f54b05127295a21c46a46c0ada6192647d206b9a1b2e641dfa050a66b443a7942d552525299f43ac4dd0d1785957555b18285636da5f16f1c4ccdc4a830a468477559c10ce880259fdae4ce01ec2f8f ()
+#10 0x0000000030933672 in SNPSee_24e99d558e8c6affa1df7449c2b9d7202d69dfb6bfd79ba23a88a3eda0ba0de11c294d4be11bb024a5498d3a6a835f7b ()
+#11 0x000000003096d0a8 in SNPSee_24e99d558e8c6affa1df7449c2b9d720b22e8afbbfc6c4f7fd86a6096da5b7b3eb9049bae9a862106a4e4ae778cecea8 ()
+#12 0x000000003096dd77 in SNPSee_24e99d558e8c6affa1df7449c2b9d7207e709f238633f96d8abc81c2157e30318f308940caeb1149e8cec4474e6143b7857b7d43557a796c4564587da004796b7fd8a7189f516c16c95c56ba7faadda2919ffa0218899a55 ()
+#13 0x0000000031429ae3 in SNPSee_24e99d558e8c6affa1df7449c2b9d720dadd50022973665ff6719760824c47d5a9f09db1d7296ac2b5d188a8b87b20447acab52010e52a1258a0571a1f04d6834f1ef31590067b6ace71319d6fc0c36977d754ab2c037bd1aba9b385e09e227f ()
+#14 0x0000000030b194cd in SNPSee_24e99d558e8c6aff94559703502d47af45d2b7d9137f1a48d251003a4933e7c8b07c3486b91184fffd1640dbf83afd9c38faa0cdd3dd27217328c5e4d48d8195 ()
+#15 0x0000000030b1a12a in SNPSee_24e99d558e8c6aff94559703502d47afd7eee58afb5979ec51e45c694a1436e8e5727e7650fcdf31d3ce27b880859fe3dead9504f8497ce119ab9172ba36ba80196f9aeef7af519324a5967023da44cb260c056463b7c64c ()
+#16 0x0000000030b3faa7 in SNPSee_93ead7156bcd5cbcc2652764ed4b0169fdbd842500d63bfb4bf269daf83cccf4 ()
+#17 0x0000000030b4ce38 in SNPSee_93ead7156bcd5cbcc2652764ed4b01690b45ea156d644b318fa0afda89a522f9 ()
+#18 0x00000000309f65a4 in SNPSee_93ead7156bcd5cbc2a4fbf90fa8d16df0fb0afd525819a9e ()
+#19 0x0000000030a0cdb7 in SNPSee_d2b4fe5311510b4aaf32e4947e454ed920d917d9109d49e2f78b26e39209c8a106c1c37ccad4e1a5 ()
+#20 0x0000000030a11d3d in SNPSee_d2b4fe5311510b4a29faf1c24296261caa6fc79cacf8ab898f04c0cc26d50d59c2d7c60ef82191fd6ea269e044dc4ff3 ()
+#21 0x0000000030a143ca in SNPSee_d2b4fe5311510b4a67ec0d446d21cd95596fec4d9c04bcf225c66f06de8df4c17e8ecd9977783d36a8711568fe52dd78d7430f77e8368631 ()
+#22 0x0000000030a15144 in SNPSee_d2b4fe5311510b4a65eb31a9af4f02e89ceac1dc4ac423746d39b52207a65a9f9675c68df5b9252f394aa2dfd00d976bbbfbc5f44d9ad28a ()
+#23 0x00000000308dc31d in SNPSee_b1d1d20f53c4a1fd ()
+#24 0x00000000300cde67 in SNPSee_6f590b29d87f4ffadcc5a4bf2cccfde7 ()
+#25 0x0000000022d9a434 in SNPSee_b8a6326416e41df829ec68a0b922012062350094408af1a21ccbd227fb83d675b173f8d92f57589bbe22ad9c7f731e5c91fc27a39c6775f6cdb1d47b5fa9b0e6e10dc9a76fe5f159eb11fa96ca3d6a8495503960b176c75b ()
+#26 0x0000000031c49efa in SNPSee_b33c09d91ce56faf32f307b3d0d7bfe6a81ece2db4e646fc7bfea8b89aa8d21c72b1b5fed030f4a7deda4e3278b32b4526a3d89237fa738f85fb51d28c1446d9b729f7d279808157 ()
+#27 0x0000000031c0a363 in SNPSee_18ae1188a5a6482452f3b67abbc891010269f13ce0e30d67 ()
+#28 0x0000000038539d1c in SNPSee_57415c5b07ec5e8b8118f96e6212a2c42c69fd3f49376c0d ()
+#29 0x000000003853eda5 in SNPSee_1ac40924fdff8310f5184d6eb67c5798036a89169a27d790 ()
+#30 0x0000000038540b8f in SNPSee_a00aeeb47fd325df3eff4946e57739a1 ()
+#31 0x0000000031c27e06 in SNPSee_5b9e0c983f97901fa4e0af164abe7efeb24c5f4c6136879c869b2b88ca4e26329cbb10d1a609855d ()
+#32 0x0000000031be77bc in SNPSee_59511b0144537c36c6614840eb25b067 ()
+#33 0x0000000031bf91ef in SNPSee_dfcfd18c870f576645dec230cc55940481eea9a4962927b3b2419a5f9f3803d6e6d6151e8a6657b75c63db485ae230e97b8a0dd27c2cdfedd6e7ab8b3504080f ()
+#34 0x0000000031c0a363 in SNPSee_18ae1188a5a6482452f3b67abbc891010269f13ce0e30d67 ()
+#35 0x0000000038539d1c in SNPSee_57415c5b07ec5e8b8118f96e6212a2c42c69fd3f49376c0d ()
+#36 0x000000003853eda5 in SNPSee_1ac40924fdff8310f5184d6eb67c5798036a89169a27d790 ()
+#37 0x0000000031c05670 in SNPSee_eb883b8643ac3618e46fbd7d90d84cd1d9cf41f1ea1de2433ad64196cf3fcc2ce0cf4135a98ecf06 ()
+#38 0x0000000031c07cc8 in SNPSee_c9aef8ff45700e7498f09e7fe7ec58c036cd580d7ddf92c3 ()
+#39 0x000000002d8bdf52 in SNPSee_b3a63ca9beb66366a2beecdfa325f5f8c719d82372ce6e492c882226fc02de178a5dbe8c39c15154310ed0500f64f55b24abe2287dca37ea ()
+#40 0x000000002d8c2fb8 in SNPSee_b3a63ca9beb66366a2beecdfa325f5f850e37c16b964335ba934f8a7afefeaf1 ()
+#41 0x00000000040ffc19 in SNPSee_6188b3f9a7e769c7eb2dc22ab181ff5c0260e7bf3c6e6c5b6dd310362dd3e58b19a33122e2a80c1014bca5a076370ba0686492d474ef148ca36ababef5945158a888f7e536545dec88d039942c447aad829ec3c9a13ccf1352c7f068f1dc0d713b949058f841385ce96831542394be36f2ec7e463409336ff9646fa385cc5a553529ff78d8277054cb68eca1e74b2650bc52a0a187546145fe12efa21abc06a8 ()
+#42 0x0000000004101eea in SNPSee_5a24f30b88271223 ()
+#43 0x00007f88f4c235c5 in __libc_start_main () at /lib64/libc.so.6
+#44 0x0000000004adf7ac in SNPSee_d06eed713327be76 ()
+(gdb) Detaching from program: /home/c2slab/synopsys/icc2/U-2022.12-SP3/linux64/nwtn/bin/dgcom_exec, process 143400
+[Inferior 1 (process 143400) detached]
+(gdb) 

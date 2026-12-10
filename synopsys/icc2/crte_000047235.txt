@@ -1,0 +1,558 @@
+CRTE_SNAPSHOT_START
+
+SECTION_CRTE_VERSION
+3.0
+
+SECTION_PID
+47235
+
+SECTION_POLLING_INTERVAL
+5
+
+SECTION_DATE_TIME
+Sat Nov 14 12:02:21 IST 2026 (1794637941)
+
+SECTION_OS_VERSION
+osname: Linux
+hostname: pepvlsi.stjosephs.ac.in
+arch: x86_64
+release_version: 7.1.3-1.el8.elrepo.x86_64
+
+SECTION_IPC_INFO
+
+------ Message Queues --------
+key        msqid      owner      perms      used-bytes   messages    
+
+------ Shared Memory Segments --------
+key        shmid      owner      perms      bytes      nattch     status      
+0x00000000 32768      c2slab     600        524288     2          dest         
+0x00000000 32769      c2slab     600        524288     2          dest         
+0x00000000 98307      c2slab     600        524288     2          dest         
+0x00000000 98308      c2slab     600        524288     2          dest         
+0x00000000 98309      c2slab     600        524288     2          dest         
+0x00000000 6          c2slab     600        524288     2          dest         
+0x00000000 98311      c2slab     600        524288     2          dest         
+0x00000000 98312      c2slab     600        524288     2          dest         
+0x00000000 98313      c2slab     600        524288     2          dest         
+0x00000000 10         c2slab     600        524288     2        SECTION_ULIMIT
+core file size          (blocks, -c) 0
+data seg size           (kbytes, -d) unlimited
+scheduling priority             (-e) 0
+file size               (blocks, -f) unlimited
+pending signals                 (-i) 126319
+max locked memory       (kbytes, -l) 8192
+max memory size         (kbytes, -m) unlimited
+open files                      (-n) 32768
+pipe size            (512 bytes, -p) 8
+POSIX message queues     (bytes, -q) 819200
+real-time priority              (-r) 0
+stack size              (kbytes, -s) 8192
+cpu time               (seconds, -t) unlimited
+max user processes              (-u) 126319
+virtual memory          (kbytes, -v) unlimited
+file locks                      (-x) unlimited
+
+SECTION_SYSCONF
+_SC_THREAD_SAFE_FUNCTIONS= 200809
+_SC_CLK_TCK= 100
+_SC_OPEN_MAX= 32768
+_SC_PAGE_SIZE= 4096
+_SC_ARG_MAX= 2097152
+_SC_CHILD_MAX= 126319
+_SC_LINE_MAX= 2048
+
+SECTION_FULL_COMMAND
+/home/c2slab/synopsys/icc2/U-2022.12-SP3/linux64/nwtn/bin/icc2_exec -root_path /home/c2slab/synopsys/icc2/U-2022.12-SP3
+
+SECTION_CPUINFO
+total_core: 32
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 779
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 1719
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 2017
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 800
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 800
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 800
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 797
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 1023
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 1134
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 800
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 800
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 5200
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 802
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 1248
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 801
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 800
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 4199
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 800
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 800
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 800
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 1012
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 4111
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 4131
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 4053
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 4196
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 4261
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 799
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 4258
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 800
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 4152
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 801
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+model_name:  Intel(R) Core(TM) i9-14900
+flags:  fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req hfi vnmi umip pku ospke waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr ibt flush_l1d arch_capabilities
+cpu_family: 6
+core_frequency_mhz: 795
+core_per_socket: 0
+stepping: 1
+cache_size_kb: 36864
+ht: 0
+
+SECTION_OS_RELEASE_VERSION
+Rocky Linux release 8.10 (Green Obsidian)
+
+
+SECTION_SYS/VM
+/proc/sys/vm/admin_reserve_kbytes:8192
+/proc/sys/vm/compact_unevictable_allowed:1
+/proc/sys/vm/compaction_proactiveness:20
+/proc/sys/vm/defrag_mode:0
+/proc/sys/vm/dirty_background_bytes:0
+/proc/sys/vm/dirty_background_ratio:10
+/proc/sys/vm/dirty_bytes:0
+/proc/sys/vm/dirty_expire_centisecs:3000
+/proc/sys/vm/dirty_ratio:40
+/proc/sys/vm/dirty_writeback_centisecs:500
+/proc/sys/vm/dirtytime_expire_seconds:43200
+/proc/sys/vm/enable_soft_offline:1
+/proc/sys/vm/extfrag_threshold:500
+/proc/sys/vm/hugetlb_optimize_vmemmap:0
+/proc/sys/vm/hugetlb_shm_group:0
+/proc/sys/vm/laptop_mode:0
+/proc/sys/vm/legacy_va_layout:0
+/proc/sys/vm/lowmem_reserve_ratio:256	256	32	0	0
+/proc/sys/vm/max_map_count:65530
+/proc/sys/vm/memfd_noexec:0
+/proc/sys/vm/memory_failure_early_kill:0
+/proc/sys/vm/memory_failure_recovery:1
+/proc/sys/vm/min_free_kbytes:67584
+/proc/sys/vm/min_slab_ratio:5
+/proc/sys/vm/min_unmapped_ratio:1
+/proc/sys/vm/mmap_min_addr:4096
+/proc/sys/vm/movable_gigantic_pages:0
+/proc/sys/vm/nr_hugepages:0
+/proc/sys/vm/nr_hugepages_mempolicy:0
+/proc/sys/vm/nr_overcommit_hugepages:0
+/proc/sys/vm/numa_stat:1
+/proc/sys/vm/numa_zonelist_order:Node
+/proc/sys/vm/oom_dump_tasks:1
+/proc/sys/vm/oom_kill_allocating_task:0
+/proc/sys/vm/overcommit_kbytes:0
+/proc/sys/vm/overcommit_memory:0
+/proc/sys/vm/overcommit_ratio:50
+/proc/sys/vm/page-cluster:3
+/proc/sys/vm/page_lock_unfairness:5
+/proc/sys/vm/panic_on_oom:0
+/proc/sys/vm/percpu_pagelist_high_fraction:0
+/proc/sys/vm/stat_interval:1
+/proc/sys/vm/swappiness:10
+/proc/sys/vm/unprivileged_userfaultfd:1
+/proc/sys/vm/user_reserve_kbytes:131072
+/proc/sys/vm/vfs_cache_pressure:100
+/proc/sys/vm/vfs_cache_pressure_denom:100
+/proc/sys/vm/watermark_boost_factor:15000
+/proc/sys/vm/watermark_scale_factor:10
+/proc/sys/vm/zone_reclaim_mode:0
+
+
+SECTION_SWAP
+swap_partition: /dev/dm-1
+size_gb: 7
+
+CRTE_SNAPSHOT_END
+
+CRTE_PERIODIC_START 1 1794637941261
+
+SECTION_MPSTAT
+total_core: 32
+
+CPU     %user   %kernel %wait   %idle   
+all   2.619864 0.332981 0.040157 97.007004
+0     0.471799 0.763778 0.041000 98.723419
+1     0.207064 0.073975 0.019368 99.699585
+2     0.688794 0.404551 0.041808 98.864845
+3     0.180219 0.028916 0.012844 99.778015
+4     0.754836 0.434576 0.045578 98.765015
+5     0.176588 0.034295 0.016139 99.772980
+6     0.822192 0.453445 0.052986 98.671379
+7     0.189501 0.030530 0.014660 99.765312
+8     6.655974 0.954740 0.107668 92.281616
+9     6.358170 0.483900 0.110045 93.047890
+10     20.037104 0.525948 0.092122 79.344826
+11     38.001263 0.228977 0.032077 61.737682
+12     1.001411 0.596713 0.154043 98.247833
+13     0.173293 0.031740 0.017080 99.777893
+14     0.928346 0.531224 0.097278 98.443153
+15     0.167974 0.027099 0.023871 99.781059
+16     0.687327 0.402269 0.043105 98.867302
+17     0.601623 0.313487 0.039001 99.045883
+18     0.514720 0.230767 0.043571 99.210938
+19     0.455349 0.177513 0.043908 99.323235
+20     0.452999 0.238031 0.044311 99.264664
+21     0.485102 1.068903 0.031020 98.414978
+22     0.511009 0.231336 0.028976 99.228676
+23     0.486550 0.201895 0.036305 99.275253
+24     0.686154 0.668239 0.023552 98.622055
+25     0.370400 0.279060 0.018147 99.332397
+26     0.432847 0.362576 0.012697 99.191879
+27     0.311404 0.188375 0.010152 99.490067
+28     0.260949 0.159622 0.006724 99.572708
+29     0.260137 0.169637 0.006118 99.564102
+30     0.258053 0.170780 0.012103 99.559067
+31     0.264843 0.186110 0.006387 99.542656
+SECTION_LOADAVG
+1.83 1.46 1.10 2/1510 115444
+
+SECTION_PID_STATUS
+name: icc2_exec
+state: 1
+vmsize: 9330628
+vmrss: 1758240
+vmdata: 6712560
+vmstk: 136
+vmexe: 919436
+vmlib: 727816
+threads: 23
+
+SECTION_PROCESS_CPU_UTIL
+pid: 47235
+cpu_total_time: 47582939
+cpu_used_time: 48687
+cpu_p: 
+
+SECTION_SYSTEM_CPU_UTIL
+sys_cpu_p: 
+
+SECTION_MEMINFO
+memtotal: 32526092
+memfree: 2414236
+cached: 13193988
+swapcached: 36
+active: 8135156
+swaptotal: 8097788
+swapfree: 8080944
+
+SECTION_SMAPS
+shared_kb: 702816
+private_kb: 1055424
+
+SECTION_DF
+Filesystem  Size  Used Avail Use%
+filesystem        69G  13G  56G    20
+
+Filesystem    Inodes   IUsed   IFree   IUse%
+filesystem          36700160  273225 36426935   4294954064
+
+SECTION_CWD
+Filesystem  Size  Used Avail Use%
+filesystem        874G  371G  502G    42
+
+Filesystem    Inodes   IUsed   IFree   IUse%
+filesystem          458520576  1620383 456900193   4294965705
+
+SECTION_SWAP_RATE
+blk_read: 4440
+blk_wrtn: 32872
+swap_in_rate: 
+swap_out_rate: 
+swap_in_rate: 
+swap_out_rate: 
+
+SECTION_FD_SIZE
+files: 50
+total_size: 67705906
+
+SECTION_NET_INTERFACE
+total_eth_avbl: 3
+
+name net_rx_err net_rx_drp net_tx_err net_tx_drp 
+    lo:          0        0        0        0
+  eno1:               0        0        0        0
+wlp3s0:         0        16344        0        8
+
+SECTION_NFSSTAT
+Error: Could not collect the data.
+
+SECTION_THREAD_CPU_UTIL
+47235 : 47235 (icc2_exec) R 5503 47223 9151 0 -1 4194304 208287 557031 81 83 4308 3899 973 219 20 0 23 0 565825 9554563072 438268 18446744073709551615 6975488 948477121 140723694702928 0 0 0 16384 18878464 1217982207 0 0 0 17 8 0 0 0 0 0 1187767168 1239931104 2068602880 140723694707225 140723694707345 140723694707345 140723694714804 0
+47239 : 47239 (jemalloc_bg_thd) S 5503 47223 9151 0 -1 4194368 0 557031 0 83 0 0 973 219 20 0 23 0 565848 9554563072 438268 18446744073709551615 6975488 948477121 140723694702928 0 0 0 2147221247 18878464 1217982207 1 0 0 -1 26 0 0 0 0 0 1187767168 1239931104 2068602880 140723694707225 140723694707345 140723694707345 140723694714804 0
+47255 : 47255 (icc2_exec) S 5503 47223 9151 0 -1 4194368 3 557031 0 83 0 0 973 219 20 0 23 0 566065 9554563072 438268 18446744073709551615 6975488 948477121 140723694702928 0 0 0 2147221247 18878464 1217982207 1 0 0 -1 20 0 0 0 0 0 1187767168 1239931104 2068602880 140723694707225 140723694707345 140723694707345 140723694714804 0
+47307 : 47307 (icc2_exec) S 5503 47223 9151 0 -1 4194368 5 557031 0 83 2133 5533 973 219 20 0 23 0 566939 9554563072 438268 18446744073709551615 6975488 948477121 140723694702928 0 0 0 8192 18878464 1217982207 1 0 0 -1 10 0 0 0 0 0 1187767168 1239931104 2068602880 140723694707225 140723694707345 140723694707345 140723694714804 0
+47344 : 47344 (icc2_exec) S 5503 47223 9151 0 -1 4194368 375 557031 0 83 26 2 973 219 20 0 23 0 566962 9554563072 438268 18446744073709551615 6975488 948477121 140723694702928 0 0 0 8192 18878464 1217982207 1 0 0 -1 19 0 0 0 0 0 1187767168 1239931104 2068602880 140723694707225 140723694707345 140723694707345 140723694714804 0
+47345 : 47345 (icc2_exec) S 5503 47223 9151 0 -1 4194368 388 557031 0 83 28 1 973 219 20 0 23 0 566962 9554563072 438268 18446744073709551615 6975488 948477121 140723694702928 0 0 0 8192 18878464 1217982207 1 0 0 -1 5 0 0 0 0 0 1187767168 1239931104 2068602880 140723694707225 140723694707345 140723694707345 140723694714804 0
+47382 : 47382 (QXcbEventQueue) S 5503 47223 9151 0 -1 4194368 16 557031 1 83 7 9 973 219 20 0 23 0 567554 9554563072 438268 18446744073709551615 6975488 948477121 140723694702928 0 0 0 8192 18878464 1217982207 1 0 0 -1 23 0 0 0 0 0 1187767168 1239931104 2068602880 140723694707225 140723694707345 140723694707345 140723694714804 0
+47463 : 47463 (icc2_exec) S 5503 47223 9151 0 -1 4194368 5 557031 0 83 1274 3636 973 219 20 0 23 0 567651 9554563072 438268 18446744073709551615 6975488 948477121 140723694702928 0 0 0 8192 18878464 1217982207 1 0 0 -1 14 0 0 0 0 0 1187767168 1239931104 2068602880 140723694707225 140723694707345 140723694707345 140723694714804 0
+47565 : 47565 (icc2_exec) S 5503 47223 9151 0 -1 4194368 384 557031 0 83 27 1 973 219 20 0 23 0 569315 9554563072 438268 18446744073709551615 6975488 948477121 140723694702928 0 0 0 8192 18878464 1217982207 1 0 0 -1 9 0 0 0 0 0 1187767168 1239931104 2068602880 140723694707225 140723694707345 140723694707345 140723694714804 0
+47566 : 47566 (icc2_exec) S 5503 47223 9151 0 -1 4194368 257 557031 0 83 26 1 973 219 20 0 23 0 569315 9554563072 438268 18446744073709551615 6975488 948477121 140723694702928 0 0 0 8192 18878464 1217982207 1 0 0 -1 7 0 0 0 0 0 1187767168 1239931104 2068602880 140723694707225 140723694707345 140723694707345 140723694714804 0
+47567 : 47567 (icc2_exec) S 5503 47223 9151 0 -1 4194368 406 557031 0 83 28 1 973 219 20 0 23 0 569315 9554563072 438268 18446744073709551615 6975488 948477121 140723694702928 0 0 0 8192 18878464 1217982207 1 0 0 -1 3 0 0 0 0 0 1187767168 1239931104 2068602880 140723694707225 140723694707345 140723694707345 140723694714804 0
+47568 : 47568 (icc2_exec) S 5503 47223 9151 0 -1 4194368 385 557031 0 83 26 2 973 219 20 0 23 0 569315 9554563072 438268 18446744073709551615 6975488 948477121 140723694702928 0 0 0 8192 18878464 1217982207 1 0 0 -1 4 0 0 0 0 0 1187767168 1239931104 2068602880 140723694707225 140723694707345 140723694707345 140723694714804 0
+47569 : 47569 (icc2_exec) S 5503 47223 9151 0 -1 4194368 80 557031 0 83 29 1 973 219 20 0 23 0 569315 9554563072 438268 18446744073709551615 6975488 948477121 140723694702928 0 0 0 8192 18878464 1217982207 1 0 0 -1 10 0 0 0 0 0 1187767168 1239931104 2068602880 140723694707225 140723694707345 140723694707345 140723694714804 0
+47570 : 47570 (icc2_exec) S 5503 47223 9151 0 -1 4194368 291 557031 0 83 28 2 973 219 20 0 23 0 569315 9554563072 438268 18446744073709551615 6975488 948477121 140723694702928 0 0 0 8192 18878464 1217982207 1 0 0 -1 12 0 0 0 0 0 1187767168 1239931104 2068602880 140723694707225 140723694707345 140723694707345 140723694714804 0
+47571 : 47571 (icc2_exec) S 5503 47223 9151 0 -1 4194368 273 557031 0 83 30 1 973 219 20 0 23 0 569315 9554563072 438268 18446744073709551615 6975488 948477121 140723694702928 0 0 0 8192 18878464 1217982207 1 0 0 -1 2 0 0 0 0 0 1187767168 1239931104 2068602880 140723694707225 140723694707345 140723694707345 140723694714804 0
+47572 : 47572 (icc2_exec) S 5503 47223 9151 0 -1 4194368 285 557031 0 83 27 1 973 219 20 0 23 0 569315 9554563072 438268 18446744073709551615 6975488 948477121 140723694702928 0 0 0 8192 18878464 1217982207 1 0 0 -1 16 0 0 0 0 0 1187767168 1239931104 2068602880 140723694707225 140723694707345 140723694707345 140723694714804 0
+47573 : 47573 (icc2_exec) S 5503 47223 9151 0 -1 4194368 254 557031 0 83 27 1 973 219 20 0 23 0 569315 9554563072 438268 18446744073709551615 6975488 948477121 140723694702928 0 0 0 8192 18878464 1217982207 1 0 0 -1 9 0 0 0 0 0 1187767168 1239931104 2068602880 140723694707225 140723694707345 140723694707345 140723694714804 0
+47574 : 47574 (icc2_exec) S 5503 47223 9151 0 -1 4194368 278 557031 0 83 29 1 973 219 20 0 23 0 569315 9554563072 438268 18446744073709551615 6975488 948477121 140723694702928 0 0 0 8192 18878464 1217982207 1 0 0 -1 24 0 0 0 0 0 1187767168 1239931104 2068602880 140723694707225 140723694707345 140723694707345 140723694714804 0
+47575 : 47575 (icc2_exec) S 5503 47223 9151 0 -1 4194368 82 557031 0 83 29 1 973 219 20 0 23 0 569315 9554563072 438268 18446744073709551615 6975488 948477121 140723694702928 0 0 0 8192 18878464 1217982207 1 0 0 -1 1 0 0 0 0 0 1187767168 1239931104 2068602880 140723694707225 140723694707345 140723694707345 140723694714804 0
+47576 : 47576 (icc2_exec) S 5503 47223 9151 0 -1 4194368 266 557031 0 83 29 1 973 219 20 0 23 0 569315 9554563072 438268 18446744073709551615 6975488 948477121 140723694702928 0 0 0 8192 18878464 1217982207 1 0 0 -1 13 0 0 0 0 0 1187767168 1239931104 2068602880 140723694707225 140723694707345 140723694707345 140723694714804 0
+47577 : 47577 (icc2_exec) S 5503 47223 9151 0 -1 4194368 622 557031 0 83 31 2 973 219 20 0 23 0 569315 9554563072 438268 18446744073709551615 6975488 948477121 140723694702928 0 0 0 8192 18878464 1217982207 1 0 0 -1 6 0 0 0 0 0 1187767168 1239931104 2068602880 140723694707225 140723694707345 140723694707345 140723694714804 0
+47578 : 47578 (Thread (pooled)) S 5503 47223 9151 0 -1 4194368 0 557031 0 83 3 3 973 219 20 0 23 0 569332 9554563072 438268 18446744073709551615 6975488 948477121 140723694702928 0 0 0 8192 18878464 1217982207 1 0 0 -1 17 0 0 0 0 0 1187767168 1239931104 2068602880 140723694707225 140723694707345 140723694707345 140723694714804 0
+47582 : 47582 (Thread (pooled)) S 5503 47223 9151 0 -1 4194368 35 557031 0 83 26 2 973 219 20 0 23 0 569389 9554563072 438268 18446744073709551615 6975488 948477121 140723694702928 0 0 0 8192 18878464 1217982207 1 0 0 -1 18 0 0 0 0 0 1187767168 1239931104 2068602880 140723694707225 140723694707345 140723694707345 140723694714804 0
+
+CRTE_PERIODIC_END 1 1794637941261

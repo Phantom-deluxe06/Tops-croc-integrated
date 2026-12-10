@@ -108,3 +108,15 @@ synopsys/vcs/novas*
 synopsys/icc2/croc_lib/
 synopsys/icc2/logs/
 synopsys/vcs/*.vcd
+# TOPS: simulation outputs and delivered zip folders
+tops_user/sim/
+tops_user/tops_*_drop/
+tops_*_drop/
+*.zip
+csrc/
+*.daidir/
+ucli.key
+*.fsdb
+tops_user/syn/work/
+verdi_config_file
+novas*

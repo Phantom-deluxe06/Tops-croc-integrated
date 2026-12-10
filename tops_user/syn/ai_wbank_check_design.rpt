@@ -1,0 +1,46 @@
+ 
+****************************************
+check_design summary:
+Version:     T-2022.03-SP5
+Date:        Wed Dec  9 08:52:32 2026
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                     32
+    Shorted outputs (LINT-31)                                      32
+--------------------------------------------------------------------------------
+
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[31]' is connected directly to output port 'eng_rdata_o[31]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[30]' is connected directly to output port 'eng_rdata_o[30]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[29]' is connected directly to output port 'eng_rdata_o[29]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[28]' is connected directly to output port 'eng_rdata_o[28]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[27]' is connected directly to output port 'eng_rdata_o[27]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[26]' is connected directly to output port 'eng_rdata_o[26]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[25]' is connected directly to output port 'eng_rdata_o[25]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[24]' is connected directly to output port 'eng_rdata_o[24]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[23]' is connected directly to output port 'eng_rdata_o[23]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[22]' is connected directly to output port 'eng_rdata_o[22]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[21]' is connected directly to output port 'eng_rdata_o[21]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[20]' is connected directly to output port 'eng_rdata_o[20]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[19]' is connected directly to output port 'eng_rdata_o[19]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[18]' is connected directly to output port 'eng_rdata_o[18]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[17]' is connected directly to output port 'eng_rdata_o[17]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[16]' is connected directly to output port 'eng_rdata_o[16]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[15]' is connected directly to output port 'eng_rdata_o[15]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[14]' is connected directly to output port 'eng_rdata_o[14]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[13]' is connected directly to output port 'eng_rdata_o[13]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[12]' is connected directly to output port 'eng_rdata_o[12]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[11]' is connected directly to output port 'eng_rdata_o[11]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[10]' is connected directly to output port 'eng_rdata_o[10]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[9]' is connected directly to output port 'eng_rdata_o[9]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[8]' is connected directly to output port 'eng_rdata_o[8]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[7]' is connected directly to output port 'eng_rdata_o[7]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[6]' is connected directly to output port 'eng_rdata_o[6]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[5]' is connected directly to output port 'eng_rdata_o[5]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[4]' is connected directly to output port 'eng_rdata_o[4]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[3]' is connected directly to output port 'eng_rdata_o[3]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[2]' is connected directly to output port 'eng_rdata_o[2]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[1]' is connected directly to output port 'eng_rdata_o[1]'. (LINT-31)
+Warning: In design 'ai_wbank_USE_MACRO1', output port 'cpu_rdata_o[0]' is connected directly to output port 'eng_rdata_o[0]'. (LINT-31)
+1

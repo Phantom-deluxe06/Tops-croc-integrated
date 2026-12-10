@@ -1,0 +1,43 @@
+ 
+                              IC Compiler II (TM)
+
+                Version U-2022.12-SP3 for linux64 - Apr 18, 2023
+  This release has significant feature enhancements. Please review the Release
+                       Notes associated with this release.
+
+                    Copyright (c) 1988 - 2023 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Load ICV ICCII menu file: /home/c2slab/synopsys/icvalidator/U-2022.12-SP2/etc/tcl-u/Icc2Menu.tcl
+ + VUE INFO: Please click View->IC Validator VUE in LayoutWindow menu
+            to launch VUE.
+
+ + VUE INFO: Found a usable port: 2446
+
+icc2_shell> open_lib croc_lib -read
+Information: Loading library file '/home/c2slab/Documents/INFINITY_CROC/synopsys/icc2/croc_lib' (FILE-007)
+Information: Loading library file '/home/c2slab/PDK_Vault/SAED32_EDK/SAED32_EDK/lib/stdcell_rvt/ndm/saed32rvt_base_frame_timing.ndm' (FILE-007)
+{croc_lib}
+icc2_shell> open_block croc_lib:croc_soc_05_route -read
+Information: User units loaded from library 'saed32rvt_base_frame_timing' (LNK-040)
+Opening block 'croc_lib:croc_soc_05_route.design' in read mode
+{croc_lib:croc_soc_05_route.design}
+icc2_shell> link_block
+Using libraries: croc_lib saed32rvt_base_frame_timing
+Visiting block croc_lib:croc_soc_05_route.design
+Design 'croc_soc' was successfully linked.
+1
+icc2_shell> 

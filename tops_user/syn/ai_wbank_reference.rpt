@@ -1,0 +1,45 @@
+Information: Updating graph... (UID-83)
+ 
+****************************************
+Report : reference
+Design : ai_wbank_USE_MACRO1
+Version: T-2022.03-SP5
+Date   : Wed Dec  9 08:53:08 2026
+****************************************
+
+Attributes:
+    b - black box (unknown)
+   bo - allows boundary optimization
+    d - dont_touch
+   mo - map_only
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    s - synthetic operator
+    u - contains unmapped logic
+
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AND2X1_RVT         saed32rvt_tt1p05v25c
+                                  2.033152       1      2.033152  
+AO22X1_RVT         saed32rvt_tt1p05v25c
+                                  2.541440      42    106.740480  
+DFFARX1_RVT        saed32rvt_tt1p05v25c
+                                  7.116032       1      7.116032  n
+DFFX2_RVT          saed32rvt_tt1p05v25c
+                                  7.116032       1      7.116032  n
+INVX0_RVT          saed32rvt_tt1p05v25c
+                                  1.270720       8     10.165760  
+NAND2X0_RVT        saed32rvt_tt1p05v25c
+                                  1.524864       3      4.574592  
+NBUFFX2_RVT        saed32rvt_tt1p05v25c
+                                  2.033152       1      2.033152  
+OAI222X1_RVT       saed32rvt_tt1p05v25c
+                                  3.812160       1      3.812160  
+OR2X1_RVT          saed32rvt_tt1p05v25c
+                                  2.033152       1      2.033152  
+SRAM1RW512x32      saed32sram_tt1p05v25c
+                              50667.683594       2  101335.367188 b, d
+-----------------------------------------------------------------------------
+Total 10 references                                 101480.991700
+1
